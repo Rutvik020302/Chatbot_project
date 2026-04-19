@@ -1,0 +1,146 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hii", "hiii", "hello", "hey",
+        "good morning", "good evening", "hey there",
+        "hello bot", "hi chatbot", "hey assistant"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What would you like to know?",
+        "Hey! I'm here to help you."
+      ]
+    },
+
+    {
+      "tag": "courses",
+      "patterns": [
+        "what courses do you offer",
+        "courses available",
+        "data science course",
+        "machine learning course",
+        "what can I learn",
+        "available programs",
+        "tell me about courses",
+        "training programs",
+        "what are the courses",
+        "which course is available"
+      ],
+      "responses": [
+        "We offer courses in Data Science, Machine Learning, Artificial Intelligence, and Web Development.",
+        "Our institute provides training in AI, ML, Data Science, and Software Development."
+      ]
+    },
+
+    {
+      "tag": "fees",
+      "patterns": [
+        "fees", "course fees", "price", "cost",
+        "how much fees", "what is the fee",
+        "tell me the price", "fee structure",
+        "what is cost of course"
+      ],
+      "responses": [
+        "The course fees range between ₹20,000 and ₹50,000 depending on the program.",
+        "Fees vary by course, but typically fall between ₹20K–₹50K."
+      ]
+    },
+
+    {
+      "tag": "duration",
+      "patterns": [
+        "duration", "course duration", "how long",
+        "months", "how many months",
+        "training period", "how long course takes",
+        "course length"
+      ],
+      "responses": [
+        "The duration of our courses is between 3 to 6 months.",
+        "Most courses take around 3–6 months to complete."
+      ]
+    },
+
+    {
+      "tag": "placement",
+      "patterns": [
+        "placement", "job support", "do you provide placement",
+        "placement assistance", "job guarantee",
+        "will I get job", "career support"
+      ],
+      "responses": [
+        "Yes, we provide placement assistance and help students prepare for interviews.",
+        "We offer strong placement support including resume building and interview preparation."
+      ]
+    },
+
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact", "phone number", "email",
+        "how to contact", "reach you",
+        "contact details", "support number"
+      ],
+      "responses": [
+        "You can contact us at support@institute.com or call 9876543210.",
+        "Feel free to reach out via email or phone for more details."
+      ]
+    },
+
+    {
+      "tag": "location",
+      "patterns": [
+        "location", "where are you located",
+        "address", "institute location",
+        "where is institute", "branch location"
+      ],
+      "responses": [
+        "We are located in Pune, India.",
+        "Our institute is based in Pune with online learning options available."
+      ]
+    },
+
+    {
+      "tag": "certification",
+      "patterns": [
+        "certificate", "certification",
+        "will I get certificate",
+        "course certificate",
+        "certified program"
+      ],
+      "responses": [
+        "Yes, you will receive a certification after successfully completing the course.",
+        "We provide industry-recognized certificates."
+      ]
+    },
+
+    {
+      "tag": "projects",
+      "patterns": [
+        "projects", "real world projects",
+        "will I work on projects",
+        "practical experience",
+        "hands on training"
+      ],
+      "responses": [
+        "Yes, we provide hands-on projects to give real-world experience.",
+        "You will work on live projects during the course."
+      ]
+    },
+
+    {
+      "tag": "bye",
+      "patterns": [
+        "bye", "goodbye", "see you",
+        "exit", "talk later"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later! Feel free to come back anytime."
+      ]
+    }
+
+  ]
+}
